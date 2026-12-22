@@ -22,7 +22,7 @@ export function SiteHeader({ showLang = false }: { showLang?: boolean }) {
         <Brand />
         <nav aria-label="Product pages" className="hidden items-center gap-0.5 lg:flex">
           {PRODUCT_PAGES.map((page) => (
-            <Link key={page.to} to={page.to} className={linkBase} activeProps={linkActive} activeOptions={{ exact: true }}>
+            <Link key={page.to} to={page.to} className={linkBase} activeProps={linkActive} activeOptions={{ exact: true, includeSearch: false }}>
               {showLang ? t(page.label, page.labelBn) : page.label}
             </Link>
           ))}
@@ -41,11 +41,11 @@ export function SiteHeader({ showLang = false }: { showLang?: boolean }) {
             <SheetContent side="right" className="w-72">
               <SheetTitle className="font-display">Niramoy</SheetTitle>
               <nav aria-label="Menu" className="mt-4 flex flex-col gap-1">
-                <Link to="/" onClick={() => setOpen(false)} className={linkBase} activeProps={linkActive} activeOptions={{ exact: true }}>
+                <Link to="/" onClick={() => setOpen(false)} className={linkBase} activeProps={linkActive} activeOptions={{ exact: true, includeSearch: false }}>
                   Home
                 </Link>
                 {PRODUCT_PAGES.map((page) => (
-                  <Link key={page.to} to={page.to} onClick={() => setOpen(false)} className={linkBase} activeProps={linkActive} activeOptions={{ exact: true }}>
+                  <Link key={page.to} to={page.to} onClick={() => setOpen(false)} className={linkBase} activeProps={linkActive} activeOptions={{ exact: true, includeSearch: false }}>
                     {page.label}
                   </Link>
                 ))}
