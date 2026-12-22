@@ -1,8 +1,9 @@
 import { streamResponse } from "@lovable.dev/ai-gateway";
 
+import { SAFETY_RULES_TEXT } from "./safety-text";
+
 /** Fixed rules appended to every agent prompt; an admin cannot edit them away. */
-export const SAFETY_RULES =
-  "Hard rules: never diagnose, never name a likely disease, never prescribe, never suggest or change a medicine or dose, never interpret a test result. Use only what the person wrote. Invented patients only. A doctor or assistant reviews your output.";
+export const SAFETY_RULES = SAFETY_RULES_TEXT;
 
 /** Asks the live AI service for a JSON object that follows the given schema. */
 export async function askJson(instructions: string, input: string, name: string, schema: Record<string, unknown>): Promise<unknown> {

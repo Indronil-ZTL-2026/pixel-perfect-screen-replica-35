@@ -6,8 +6,7 @@ import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { Button } from "@/components/ui/button";
 import { useI18n } from "@/lib/i18n";
 
-const SHARE_IMAGE = "__SHARE_IMAGE__";
-
+// No og:image here: hosting adds the project's share image for the home page at serve time.
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -16,9 +15,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Niramoy (নিরাময়) — know your real turn at the doctor's chamber" },
       { property: "og:description", content: "Live serial, smart waitlist, report fast lane and 7-day follow-up for doctors' chambers in small towns of Bangladesh." },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: SHARE_IMAGE },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: SHARE_IMAGE },
     ],
   }),
   component: Home,
