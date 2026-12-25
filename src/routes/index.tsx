@@ -76,7 +76,7 @@ function Home() {
                   </Link>
                 </Button>
               </div>
-              <p className="mt-4 text-sm text-primary-foreground/75">{t("One click. No email, no password. Invented patients only.", "এক ক্লিক। ইমেইল বা পাসওয়ার্ড লাগবে না। সব রোগী কাল্পনিক।")}</p>
+              <p className="mt-4 text-sm text-primary-foreground/75">{t("One click. No email, no password. Try it on your phone. Invented patients only.", "এক ক্লিক। ইমেইল বা পাসওয়ার্ড লাগবে না। সব রোগী কাল্পনিক।")}</p>
             </div>
             <PhoneMock />
           </div>
